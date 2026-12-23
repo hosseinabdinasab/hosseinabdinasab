@@ -2,8 +2,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:111827,100:0f766e&amp;height=200&amp;section=header&amp;text=HOSSEIN&amp;fontSize=56&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=Laravel%20%26%20PHP%20Developer&amp;descAlignY=58&amp;descSize=18" alt="HOSSEIN" width="100%">
-
 # HOSSEIN
 
 **Laravel & PHP Developer** · Web Apps & Panels
