@@ -1,5 +1,3 @@
-<div dir="rtl">
-
 <div align="center">
 
 # HOSSEIN
@@ -17,49 +15,47 @@ Learning, Building, Growing
 
 ---
 
-## درباره من
+## About me
 
-توسعه‌دهنده Laravel و PHP هستم. کارم وب‌اپ و پنل است؛ چیزهایی که باید هر روز بالا بمانند و کار را راه بیندازند.
+I am a Laravel and PHP developer. I build web apps and panels that need to stay up every day and get the job done.
 
-بیوی پروفایل همین سه خط است:
+The profile bio is these three lines:
 
 > 👨‍💻 Laravel & PHP Developer  
 > ⚡️ Web Apps & Panels  
 > 🚀 Learning, Building, Growing
 
-در **DonyayeServer** کار می‌کنم و تمرکزم روی ساختن ابزار و پنل است.
+I work at **DonyayeServer**, and my focus is building tools and panels.
 
-## چه می‌سازم
+## What I build
 
-- وب‌اپ با Laravel و PHP
-- پنل‌های مدیریت، از جمله یکپارچه‌سازی WHM / cPanel با Cloudflare
-- ابزارهایی که کنار همان پنل‌ها، کار سرور را ساده‌تر می‌کنند
+- Web apps with Laravel and PHP
+- Admin panels, including WHM / cPanel integration with Cloudflare
+- Tools that sit beside those panels and make server work simpler
 
-## استک
+## Stack
 
 <p>
   <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
   <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white">
 </p>
 
-## پروژه‌ها
+## Projects
 
-| پروژه | چیست |
+| Project | What it is |
 |---|---|
-| [WHMCloudFlare](https://github.com/hosseinabdinasab/WHMCloudFlare) | یکپارچه‌سازی WHM و cPanel با Cloudflare |
-| [Nethogs-Json-main](https://github.com/hosseinabdinasab/Nethogs-Json-main) | خروجی JSON برای مصرف پهنای باند فرایندها |
-| [broom](https://github.com/hosseinabdinasab/broom) | فورک سرور بوت بدون دیسک؛ کار روی پنل و زبان فارسی |
+| [WHMCloudFlare](https://github.com/hosseinabdinasab/WHMCloudFlare) | WHM and cPanel integration with Cloudflare |
+| [Nethogs-Json-main](https://github.com/hosseinabdinasab/Nethogs-Json-main) | JSON output for per-process bandwidth usage |
+| [broom](https://github.com/hosseinabdinasab/broom) | Fork of a diskless boot server; work on the panel and Persian language |
 
-## الان
+## Now
 
-یاد می‌گیرم، می‌سازم، جلو می‌روم.
+Learning, building, growing.
 
-برای پیام، [تلگرام](https://t.me/HOSSEINABDINASAB) یا [لینک پروفایل](https://donyayelink.click/aq9qc) هست.
+To reach me, use [Telegram](https://t.me/HOSSEINABDINASAB) or the [profile link](https://donyayelink.click/aq9qc).
 
 <div align="center">
 
 ![Profile views](https://komarev.com/ghpvc/?username=hosseinabdinasab&style=flat-square&color=0f766e)
-
-</div>
 
 </div>
